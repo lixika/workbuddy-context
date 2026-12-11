@@ -1,0 +1,10 @@
+# 生成的看板与聚合数据（可能含本机使用信息，不入库）
+*.html
+*.json
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 本机 WorkBuddy 数据，不在仓库内
+.workbuddy/
